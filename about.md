@@ -1,8 +1,9 @@
 ---
 layout: default
-title: about
+title: About me
 ---
+# About me
 
-# about
+My name is Denys and I am a QA engineer. I test web applications and APIs and help the team find problems before users do. I created this website while learning about DevSecOps.
 
-Text here
+[Home](index.html)

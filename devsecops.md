@@ -1,8 +1,9 @@
 ---
 layout: default
-title: devsecops
+title: What I learned about DevSecOps
 ---
+# What I learned about DevSecOps
 
-# devsecops
+DevSecOps is based on three principles: flow, feedback, and continual learning. Quality and security are the responsibility of the whole team, not one department. Small changes are easier to test and safer to release.
 
-This is info
+[Home](index.html)

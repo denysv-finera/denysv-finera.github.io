@@ -1,8 +1,13 @@
 ---
 layout: default
-title: tools
+title: My tools
 ---
+# My tools
 
-# tools
+These are the tools I use for testing:
 
-Text here
+- **Postman** for API testing
+- **k6** for load testing
+- **Jira** for tasks and bug reports
+
+[Home](index.html)
